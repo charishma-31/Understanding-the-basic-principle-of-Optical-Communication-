@@ -19,4 +19,6 @@ Numerical Aperture measurement Jig
  7. Tabulate the various distances and diameter of the circles made on the white screen and compute the numerical aperture from the formula.
 ---
 
-## Result
+## Result:
+<img width="938" height="1599" alt="image" src="https://github.com/user-attachments/assets/2bd2462f-37bd-4ca2-9454-91952980d737" />
+
