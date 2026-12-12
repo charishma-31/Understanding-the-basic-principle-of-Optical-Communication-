@@ -20,5 +20,5 @@ Numerical Aperture measurement Jig
 ---
 
 ## Result:
-<img width="938" height="1599" alt="image" src="https://github.com/user-attachments/assets/2bd2462f-37bd-4ca2-9454-91952980d737" />
+<img width="974" height="1280" alt="WhatsApp Image 2026-12-12 at 6 18 35 PM" src="https://github.com/user-attachments/assets/6fae8bbb-212b-4cff-a9cb-878b2ab1d3a8" />
 
